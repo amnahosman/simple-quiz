@@ -1,0 +1,1073 @@
+{
+  "metadata": {
+    "name": "Archetype Discovery Chat",
+    "description": "Quiz to discover user's travel archetype",
+    "version": "1.0"
+  },
+  "nodes": [
+    {
+      "id": "start",
+      "type": "message",
+      "message": "Hey, welcome! Ready to discover your *travel archetype*? \ud83c\udf0d \n\n This short quiz will help reveal what kind of meaningful experience speaks to your soul. Let\u2019s dive in!",
+      "buttons": [
+        {
+          "label": "Yes, let's go!",
+          "next_id": "q1"
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "question",
+      "question": "What pulls you to explore the world?",
+      "buttons": [
+        {
+          "label": "The Seeker",
+          "next_id": "score_q1_@score_the_seeker",
+          "metadata": {
+            "archetype": "The Seeker"
+          }
+        },
+        {
+          "label": "The Creative Explorer",
+          "next_id": "score_q1_@score_the_creative_explorer",
+          "metadata": {
+            "archetype": "The Creative Explorer"
+          }
+        },
+        {
+          "label": "The Cultural Ambassador",
+          "next_id": "score_q1_@score_the_cultural_ambassador",
+          "metadata": {
+            "archetype": "The Cultural Ambassador"
+          }
+        },
+        {
+          "label": "The Resilient Challenger",
+          "next_id": "score_q1_@score_the_resilient_challenger",
+          "metadata": {
+            "archetype": "The Resilient Challenger"
+          }
+        },
+        {
+          "label": "The Curious Wanderer",
+          "next_id": "score_q1_@score_the_curious_wanderer",
+          "metadata": {
+            "archetype": "The Curious Wanderer"
+          }
+        },
+        {
+          "label": "The Healer",
+          "next_id": "score_q1_@score_the_healer",
+          "metadata": {
+            "archetype": "The Healer"
+          }
+        },
+        {
+          "label": "The Visionary Leader",
+          "next_id": "score_q1_@score_the_visionary_leader",
+          "metadata": {
+            "archetype": "The Visionary Leader"
+          }
+        },
+        {
+          "label": "The Authentic Voyager",
+          "next_id": "score_q1_@score_the_authentic_voyager",
+          "metadata": {
+            "archetype": "The Authentic Voyager"
+          }
+        },
+        {
+          "label": "The Connector",
+          "next_id": "score_q1_@score_the_connector",
+          "metadata": {
+            "archetype": "The Connector"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "question",
+      "question": "Picture a transformative trip \u2014 what does it *feel* like?",
+      "buttons": [
+        {
+          "label": "Quiet reflection in a temple or sacred space",
+          "next_id": "score_q2_@score_the_seeker",
+          "metadata": {
+            "archetype": "The Seeker"
+          }
+        },
+        {
+          "label": "A vibrant art studio or storytelling circle",
+          "next_id": "score_q2_@score_the_creative_explorer",
+          "metadata": {
+            "archetype": "The Creative Explorer"
+          }
+        },
+        {
+          "label": "Cooking meals with locals or dancing at a festival",
+          "next_id": "score_q2_@score_the_cultural_ambassador",
+          "metadata": {
+            "archetype": "The Cultural Ambassador"
+          }
+        },
+        {
+          "label": "A solo trek up a mountain",
+          "next_id": "score_q2_@score_the_resilient_challenger",
+          "metadata": {
+            "archetype": "The Resilient Challenger"
+          }
+        },
+        {
+          "label": "Wandering unfamiliar streets without a map",
+          "next_id": "score_q2_@score_the_curious_wanderer",
+          "metadata": {
+            "archetype": "The Curious Wanderer"
+          }
+        },
+        {
+          "label": "Emotional breakthroughs and deep inner work",
+          "next_id": "score_q2_@score_the_healer",
+          "metadata": {
+            "archetype": "The Healer"
+          }
+        },
+        {
+          "label": "Facilitating change in a community",
+          "next_id": "score_q2_@score_the_visionary_leader",
+          "metadata": {
+            "archetype": "The Visionary Leader"
+          }
+        },
+        {
+          "label": "Writing in a journal by a hidden lake",
+          "next_id": "score_q2_@score_the_authentic_voyager",
+          "metadata": {
+            "archetype": "The Authentic Voyager"
+          }
+        },
+        {
+          "label": "Laughing around a campfire with new friends",
+          "next_id": "score_q2_@score_the_connector",
+          "metadata": {
+            "archetype": "The Connector"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "question",
+      "question": "Who do you prefer to travel with?",
+      "buttons": [
+        {
+          "label": "Just myself \u2014 I need space to reflect",
+          "next_id": "score_q3_@score_the_seeker",
+          "metadata": {
+            "archetype": "The Seeker"
+          }
+        },
+        {
+          "label": "Other creatives and free spirits",
+          "next_id": "score_q3_@score_the_creative_explorer",
+          "metadata": {
+            "archetype": "The Creative Explorer"
+          }
+        },
+        {
+          "label": "Local hosts and community members",
+          "next_id": "score_q3_@score_the_cultural_ambassador",
+          "metadata": {
+            "archetype": "The Cultural Ambassador"
+          }
+        },
+        {
+          "label": "A small group that pushes me to grow",
+          "next_id": "score_q3_@score_the_resilient_challenger",
+          "metadata": {
+            "archetype": "The Resilient Challenger"
+          }
+        },
+        {
+          "label": "Doesn\u2019t matter \u2014 I follow my impulses",
+          "next_id": "score_q3_@score_the_curious_wanderer",
+          "metadata": {
+            "archetype": "The Curious Wanderer"
+          }
+        },
+        {
+          "label": "People who support my healing journey",
+          "next_id": "score_q3_@score_the_healer",
+          "metadata": {
+            "archetype": "The Healer"
+          }
+        },
+        {
+          "label": "Visionaries and changemakers",
+          "next_id": "score_q3_@score_the_visionary_leader",
+          "metadata": {
+            "archetype": "The Visionary Leader"
+          }
+        },
+        {
+          "label": "Kindred souls on a personal truth quest",
+          "next_id": "score_q3_@score_the_authentic_voyager",
+          "metadata": {
+            "archetype": "The Authentic Voyager"
+          }
+        },
+        {
+          "label": "A circle of deeply connected companions",
+          "next_id": "score_q3_@score_the_connector",
+          "metadata": {
+            "archetype": "The Connector"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "question",
+      "question": "What kind of transformation are you really looking for?",
+      "buttons": [
+        {
+          "label": "Inner clarity and spiritual peace",
+          "next_id": "score_q4_@score_the_seeker",
+          "metadata": {
+            "archetype": "The Seeker"
+          }
+        },
+        {
+          "label": "Creative expansion and expression",
+          "next_id": "score_q4_@score_the_creative_explorer",
+          "metadata": {
+            "archetype": "The Creative Explorer"
+          }
+        },
+        {
+          "label": "Cultural understanding and empathy",
+          "next_id": "score_q4_@score_the_cultural_ambassador",
+          "metadata": {
+            "archetype": "The Cultural Ambassador"
+          }
+        },
+        {
+          "label": "Strength and resilience through adversity",
+          "next_id": "score_q4_@score_the_resilient_challenger",
+          "metadata": {
+            "archetype": "The Resilient Challenger"
+          }
+        },
+        {
+          "label": "Joyful discovery and wonder",
+          "next_id": "score_q4_@score_the_curious_wanderer",
+          "metadata": {
+            "archetype": "The Curious Wanderer"
+          }
+        },
+        {
+          "label": "Emotional or physical healing",
+          "next_id": "score_q4_@score_the_healer",
+          "metadata": {
+            "archetype": "The Healer"
+          }
+        },
+        {
+          "label": "Purpose-driven impact and leadership",
+          "next_id": "score_q4_@score_the_visionary_leader",
+          "metadata": {
+            "archetype": "The Visionary Leader"
+          }
+        },
+        {
+          "label": "Real authenticity and self-awareness",
+          "next_id": "score_q4_@score_the_authentic_voyager",
+          "metadata": {
+            "archetype": "The Authentic Voyager"
+          }
+        },
+        {
+          "label": "Deep bonds and shared human experience",
+          "next_id": "score_q4_@score_the_connector",
+          "metadata": {
+            "archetype": "The Connector"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "question",
+      "question": "Which moment sounds most fulfilling?",
+      "buttons": [
+        {
+          "label": "Journaling alone under starlight",
+          "next_id": "score_q5_@score_the_seeker",
+          "metadata": {
+            "archetype": "The Seeker"
+          }
+        },
+        {
+          "label": "Finishing a sculpture or sharing your art",
+          "next_id": "score_q5_@score_the_creative_explorer",
+          "metadata": {
+            "archetype": "The Creative Explorer"
+          }
+        },
+        {
+          "label": "Learning a traditional song with villagers",
+          "next_id": "score_q5_@score_the_cultural_ambassador",
+          "metadata": {
+            "archetype": "The Cultural Ambassador"
+          }
+        },
+        {
+          "label": "Reaching the top of a trail, exhausted but proud",
+          "next_id": "score_q5_@score_the_resilient_challenger",
+          "metadata": {
+            "archetype": "The Resilient Challenger"
+          }
+        },
+        {
+          "label": "Getting lost and stumbling upon magic",
+          "next_id": "score_q5_@score_the_curious_wanderer",
+          "metadata": {
+            "archetype": "The Curious Wanderer"
+          }
+        },
+        {
+          "label": "Letting go of old pain during a guided meditation",
+          "next_id": "score_q5_@score_the_healer",
+          "metadata": {
+            "archetype": "The Healer"
+          }
+        },
+        {
+          "label": "Pitching in on a service project you care about",
+          "next_id": "score_q5_@score_the_visionary_leader",
+          "metadata": {
+            "archetype": "The Visionary Leader"
+          }
+        },
+        {
+          "label": "Finally saying what you\u2019ve always needed to say",
+          "next_id": "score_q5_@score_the_authentic_voyager",
+          "metadata": {
+            "archetype": "The Authentic Voyager"
+          }
+        },
+        {
+          "label": "Creating something beautiful with new friends",
+          "next_id": "score_q5_@score_the_connector",
+          "metadata": {
+            "archetype": "The Connector"
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "question",
+      "question": "Pick the word that best reflects the kind of journey you seek:",
+      "buttons": [
+        {
+          "label": "Enlightenment",
+          "next_id": "score_q6_@score_the_seeker",
+          "metadata": {
+            "archetype": "The Seeker"
+          }
+        },
+        {
+          "label": "Expression",
+          "next_id": "score_q6_@score_the_creative_explorer",
+          "metadata": {
+            "archetype": "The Creative Explorer"
+          }
+        },
+        {
+          "label": "Belonging",
+          "next_id": "score_q6_@score_the_cultural_ambassador",
+          "metadata": {
+            "archetype": "The Cultural Ambassador"
+          }
+        },
+        {
+          "label": "Challenge",
+          "next_id": "score_q6_@score_the_resilient_challenger",
+          "metadata": {
+            "archetype": "The Resilient Challenger"
+          }
+        },
+        {
+          "label": "Discovery",
+          "next_id": "score_q6_@score_the_curious_wanderer",
+          "metadata": {
+            "archetype": "The Curious Wanderer"
+          }
+        },
+        {
+          "label": "Renewal",
+          "next_id": "score_q6_@score_the_healer",
+          "metadata": {
+            "archetype": "The Healer"
+          }
+        },
+        {
+          "label": "Impact",
+          "next_id": "score_q6_@score_the_visionary_leader",
+          "metadata": {
+            "archetype": "The Visionary Leader"
+          }
+        },
+        {
+          "label": "Truth",
+          "next_id": "score_q6_@score_the_authentic_voyager",
+          "metadata": {
+            "archetype": "The Authentic Voyager"
+          }
+        },
+        {
+          "label": "Connection",
+          "next_id": "score_q6_@score_the_connector",
+          "metadata": {
+            "archetype": "The Connector"
+          }
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "type": "message",
+      "message": "Thanks for your answers! \ud83e\udded \n\n We\u2019re calculating your archetype now...",
+      "buttons": [
+        {
+          "label": "Show My Archetype",
+          "next_id": "result_logic"
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "type": "message",
+      "message": "\u2728 You are [Archetype Placeholder]! \n\n Want to explore experiences built just for you?",
+      "buttons": [
+        {
+          "label": "Yes, show me!",
+          "next_id": null
+        }
+      ]
+    },
+    {
+      "id": "score_q1_@score_the_seeker",
+      "type": "set_variable",
+      "variable": "@score_the_seeker",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q2"
+    },
+    {
+      "id": "score_q1_@score_the_creative_explorer",
+      "type": "set_variable",
+      "variable": "@score_the_creative_explorer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q2"
+    },
+    {
+      "id": "score_q1_@score_the_cultural_ambassador",
+      "type": "set_variable",
+      "variable": "@score_the_cultural_ambassador",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q2"
+    },
+    {
+      "id": "score_q1_@score_the_resilient_challenger",
+      "type": "set_variable",
+      "variable": "@score_the_resilient_challenger",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q2"
+    },
+    {
+      "id": "score_q1_@score_the_curious_wanderer",
+      "type": "set_variable",
+      "variable": "@score_the_curious_wanderer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q2"
+    },
+    {
+      "id": "score_q1_@score_the_healer",
+      "type": "set_variable",
+      "variable": "@score_the_healer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q2"
+    },
+    {
+      "id": "score_q1_@score_the_visionary_leader",
+      "type": "set_variable",
+      "variable": "@score_the_visionary_leader",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q2"
+    },
+    {
+      "id": "score_q1_@score_the_authentic_voyager",
+      "type": "set_variable",
+      "variable": "@score_the_authentic_voyager",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q2"
+    },
+    {
+      "id": "score_q1_@score_the_connector",
+      "type": "set_variable",
+      "variable": "@score_the_connector",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q2"
+    },
+    {
+      "id": "score_q2_@score_the_seeker",
+      "type": "set_variable",
+      "variable": "@score_the_seeker",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q3"
+    },
+    {
+      "id": "score_q2_@score_the_creative_explorer",
+      "type": "set_variable",
+      "variable": "@score_the_creative_explorer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q3"
+    },
+    {
+      "id": "score_q2_@score_the_cultural_ambassador",
+      "type": "set_variable",
+      "variable": "@score_the_cultural_ambassador",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q3"
+    },
+    {
+      "id": "score_q2_@score_the_resilient_challenger",
+      "type": "set_variable",
+      "variable": "@score_the_resilient_challenger",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q3"
+    },
+    {
+      "id": "score_q2_@score_the_curious_wanderer",
+      "type": "set_variable",
+      "variable": "@score_the_curious_wanderer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q3"
+    },
+    {
+      "id": "score_q2_@score_the_healer",
+      "type": "set_variable",
+      "variable": "@score_the_healer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q3"
+    },
+    {
+      "id": "score_q2_@score_the_visionary_leader",
+      "type": "set_variable",
+      "variable": "@score_the_visionary_leader",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q3"
+    },
+    {
+      "id": "score_q2_@score_the_authentic_voyager",
+      "type": "set_variable",
+      "variable": "@score_the_authentic_voyager",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q3"
+    },
+    {
+      "id": "score_q2_@score_the_connector",
+      "type": "set_variable",
+      "variable": "@score_the_connector",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q3"
+    },
+    {
+      "id": "score_q3_@score_the_seeker",
+      "type": "set_variable",
+      "variable": "@score_the_seeker",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q4"
+    },
+    {
+      "id": "score_q3_@score_the_creative_explorer",
+      "type": "set_variable",
+      "variable": "@score_the_creative_explorer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q4"
+    },
+    {
+      "id": "score_q3_@score_the_cultural_ambassador",
+      "type": "set_variable",
+      "variable": "@score_the_cultural_ambassador",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q4"
+    },
+    {
+      "id": "score_q3_@score_the_resilient_challenger",
+      "type": "set_variable",
+      "variable": "@score_the_resilient_challenger",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q4"
+    },
+    {
+      "id": "score_q3_@score_the_curious_wanderer",
+      "type": "set_variable",
+      "variable": "@score_the_curious_wanderer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q4"
+    },
+    {
+      "id": "score_q3_@score_the_healer",
+      "type": "set_variable",
+      "variable": "@score_the_healer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q4"
+    },
+    {
+      "id": "score_q3_@score_the_visionary_leader",
+      "type": "set_variable",
+      "variable": "@score_the_visionary_leader",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q4"
+    },
+    {
+      "id": "score_q3_@score_the_authentic_voyager",
+      "type": "set_variable",
+      "variable": "@score_the_authentic_voyager",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q4"
+    },
+    {
+      "id": "score_q3_@score_the_connector",
+      "type": "set_variable",
+      "variable": "@score_the_connector",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q4"
+    },
+    {
+      "id": "score_q4_@score_the_seeker",
+      "type": "set_variable",
+      "variable": "@score_the_seeker",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q5"
+    },
+    {
+      "id": "score_q4_@score_the_creative_explorer",
+      "type": "set_variable",
+      "variable": "@score_the_creative_explorer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q5"
+    },
+    {
+      "id": "score_q4_@score_the_cultural_ambassador",
+      "type": "set_variable",
+      "variable": "@score_the_cultural_ambassador",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q5"
+    },
+    {
+      "id": "score_q4_@score_the_resilient_challenger",
+      "type": "set_variable",
+      "variable": "@score_the_resilient_challenger",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q5"
+    },
+    {
+      "id": "score_q4_@score_the_curious_wanderer",
+      "type": "set_variable",
+      "variable": "@score_the_curious_wanderer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q5"
+    },
+    {
+      "id": "score_q4_@score_the_healer",
+      "type": "set_variable",
+      "variable": "@score_the_healer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q5"
+    },
+    {
+      "id": "score_q4_@score_the_visionary_leader",
+      "type": "set_variable",
+      "variable": "@score_the_visionary_leader",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q5"
+    },
+    {
+      "id": "score_q4_@score_the_authentic_voyager",
+      "type": "set_variable",
+      "variable": "@score_the_authentic_voyager",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q5"
+    },
+    {
+      "id": "score_q4_@score_the_connector",
+      "type": "set_variable",
+      "variable": "@score_the_connector",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q5"
+    },
+    {
+      "id": "score_q5_@score_the_seeker",
+      "type": "set_variable",
+      "variable": "@score_the_seeker",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q6"
+    },
+    {
+      "id": "score_q5_@score_the_creative_explorer",
+      "type": "set_variable",
+      "variable": "@score_the_creative_explorer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q6"
+    },
+    {
+      "id": "score_q5_@score_the_cultural_ambassador",
+      "type": "set_variable",
+      "variable": "@score_the_cultural_ambassador",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q6"
+    },
+    {
+      "id": "score_q5_@score_the_resilient_challenger",
+      "type": "set_variable",
+      "variable": "@score_the_resilient_challenger",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q6"
+    },
+    {
+      "id": "score_q5_@score_the_curious_wanderer",
+      "type": "set_variable",
+      "variable": "@score_the_curious_wanderer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q6"
+    },
+    {
+      "id": "score_q5_@score_the_healer",
+      "type": "set_variable",
+      "variable": "@score_the_healer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q6"
+    },
+    {
+      "id": "score_q5_@score_the_visionary_leader",
+      "type": "set_variable",
+      "variable": "@score_the_visionary_leader",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q6"
+    },
+    {
+      "id": "score_q5_@score_the_authentic_voyager",
+      "type": "set_variable",
+      "variable": "@score_the_authentic_voyager",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q6"
+    },
+    {
+      "id": "score_q5_@score_the_connector",
+      "type": "set_variable",
+      "variable": "@score_the_connector",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "q6"
+    },
+    {
+      "id": "score_q6_@score_the_seeker",
+      "type": "set_variable",
+      "variable": "@score_the_seeker",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "result"
+    },
+    {
+      "id": "score_q6_@score_the_creative_explorer",
+      "type": "set_variable",
+      "variable": "@score_the_creative_explorer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "result"
+    },
+    {
+      "id": "score_q6_@score_the_cultural_ambassador",
+      "type": "set_variable",
+      "variable": "@score_the_cultural_ambassador",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "result"
+    },
+    {
+      "id": "score_q6_@score_the_resilient_challenger",
+      "type": "set_variable",
+      "variable": "@score_the_resilient_challenger",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "result"
+    },
+    {
+      "id": "score_q6_@score_the_curious_wanderer",
+      "type": "set_variable",
+      "variable": "@score_the_curious_wanderer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "result"
+    },
+    {
+      "id": "score_q6_@score_the_healer",
+      "type": "set_variable",
+      "variable": "@score_the_healer",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "result"
+    },
+    {
+      "id": "score_q6_@score_the_visionary_leader",
+      "type": "set_variable",
+      "variable": "@score_the_visionary_leader",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "result"
+    },
+    {
+      "id": "score_q6_@score_the_authentic_voyager",
+      "type": "set_variable",
+      "variable": "@score_the_authentic_voyager",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "result"
+    },
+    {
+      "id": "score_q6_@score_the_connector",
+      "type": "set_variable",
+      "variable": "@score_the_connector",
+      "operation": "increment",
+      "value": 1,
+      "next_id": "result"
+    },
+    {
+      "id": "result_logic",
+      "type": "conditions",
+      "conditions": [
+        {
+          "if": {
+            "variable": "@score_the_seeker",
+            "operator": "greater_than",
+            "value": 2
+          },
+          "next_id": "result_the_seeker"
+        },
+        {
+          "if": {
+            "variable": "@score_the_creative_explorer",
+            "operator": "greater_than",
+            "value": 2
+          },
+          "next_id": "result_the_creative_explorer"
+        },
+        {
+          "if": {
+            "variable": "@score_the_cultural_ambassador",
+            "operator": "greater_than",
+            "value": 2
+          },
+          "next_id": "result_the_cultural_ambassador"
+        },
+        {
+          "if": {
+            "variable": "@score_the_resilient_challenger",
+            "operator": "greater_than",
+            "value": 2
+          },
+          "next_id": "result_the_resilient_challenger"
+        },
+        {
+          "if": {
+            "variable": "@score_the_curious_wanderer",
+            "operator": "greater_than",
+            "value": 2
+          },
+          "next_id": "result_the_curious_wanderer"
+        },
+        {
+          "if": {
+            "variable": "@score_the_healer",
+            "operator": "greater_than",
+            "value": 2
+          },
+          "next_id": "result_the_healer"
+        },
+        {
+          "if": {
+            "variable": "@score_the_visionary_leader",
+            "operator": "greater_than",
+            "value": 2
+          },
+          "next_id": "result_the_visionary_leader"
+        },
+        {
+          "if": {
+            "variable": "@score_the_authentic_voyager",
+            "operator": "greater_than",
+            "value": 2
+          },
+          "next_id": "result_the_authentic_voyager"
+        },
+        {
+          "if": {
+            "variable": "@score_the_connector",
+            "operator": "greater_than",
+            "value": 2
+          },
+          "next_id": "result_the_connector"
+        }
+      ],
+      "default_next_id": "reveal"
+    },
+    {
+      "id": "result_the_seeker",
+      "type": "message",
+      "message": "\u2728 You are *The Seeker*! \n\n Want to explore experiences built just for you?",
+      "buttons": [
+        {
+          "label": "Yes, show me!",
+          "next_id": null
+        }
+      ]
+    },
+    {
+      "id": "result_the_creative_explorer",
+      "type": "message",
+      "message": "\u2728 You are *The Creative Explorer*! \n\n Want to explore experiences built just for you?",
+      "buttons": [
+        {
+          "label": "Yes, show me!",
+          "next_id": null
+        }
+      ]
+    },
+    {
+      "id": "result_the_cultural_ambassador",
+      "type": "message",
+      "message": "\u2728 You are *The Cultural Ambassador*! \n\n Want to explore experiences built just for you?",
+      "buttons": [
+        {
+          "label": "Yes, show me!",
+          "next_id": null
+        }
+      ]
+    },
+    {
+      "id": "result_the_resilient_challenger",
+      "type": "message",
+      "message": "\u2728 You are *The Resilient Challenger*! \n\n Want to explore experiences built just for you?",
+      "buttons": [
+        {
+          "label": "Yes, show me!",
+          "next_id": null
+        }
+      ]
+    },
+    {
+      "id": "result_the_curious_wanderer",
+      "type": "message",
+      "message": "\u2728 You are *The Curious Wanderer*! \n\n Want to explore experiences built just for you?",
+      "buttons": [
+        {
+          "label": "Yes, show me!",
+          "next_id": null
+        }
+      ]
+    },
+    {
+      "id": "result_the_healer",
+      "type": "message",
+      "message": "\u2728 You are *The Healer*! \n\n Want to explore experiences built just for you?",
+      "buttons": [
+        {
+          "label": "Yes, show me!",
+          "next_id": null
+        }
+      ]
+    },
+    {
+      "id": "result_the_visionary_leader",
+      "type": "message",
+      "message": "\u2728 You are *The Visionary Leader*! \n\n Want to explore experiences built just for you?",
+      "buttons": [
+        {
+          "label": "Yes, show me!",
+          "next_id": null
+        }
+      ]
+    },
+    {
+      "id": "result_the_authentic_voyager",
+      "type": "message",
+      "message": "\u2728 You are *The Authentic Voyager*! \n\n Want to explore experiences built just for you?",
+      "buttons": [
+        {
+          "label": "Yes, show me!",
+          "next_id": null
+        }
+      ]
+    },
+    {
+      "id": "result_the_connector",
+      "type": "message",
+      "message": "\u2728 You are *The Connector*! \n\n Want to explore experiences built just for you?",
+      "buttons": [
+        {
+          "label": "Yes, show me!",
+          "next_id": null
+        }
+      ]
+    }
+  ],
+  "start_node": "start"
+}
